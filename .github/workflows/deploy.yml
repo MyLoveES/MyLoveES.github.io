@@ -38,10 +38,25 @@ jobs:
           go-version: "^1.17.0"
       - run: go version
 
+      # Hugo's extended build no longer bundles Dart Sass. The Stack theme
+      # compiles SCSS through `toCSS`, so install the standalone Sass binary.
+      - name: Install Dart Sass
+        run: |
+          curl --fail --silent --show-error --location \
+            https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-x64.tar.gz \
+            --output /tmp/dart-sass.tar.gz
+          tar --extract --gzip --file /tmp/dart-sass.tar.gz --directory /tmp
+          echo "/tmp/dart-sass" >> "$GITHUB_PATH"
+
+      - name: Verify Dart Sass
+        run: sass --version
+
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v2
         with:
-          hugo-version: "latest"
+          # Stack v3.34.2 still uses .Site.Data, which was removed in Hugo
+          # 0.156. Pin the compatible release until the theme is upgraded.
+          hugo-version: "0.155.0"
           extended: true
 
       - name: Build
