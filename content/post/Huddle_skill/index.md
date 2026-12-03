@@ -1,5 +1,5 @@
 ---
-title: "Huddle: How Coding Agents Work Together"
+title: "Huddle: CLIs，干活！"
 date: 2026-11-30
 categories:
   - 技术

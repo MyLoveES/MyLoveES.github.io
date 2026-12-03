@@ -1,5 +1,5 @@
 ---
-title: God of Cookery - Home Edition
+title: 食神！
 date: 2025-09-07 23:38:00
 categories:
 - "生活"

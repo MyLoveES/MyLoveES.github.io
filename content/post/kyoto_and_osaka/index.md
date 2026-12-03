@@ -1,5 +1,5 @@
 ---
-title: kyoto & osaka
+title: Kyoto & Osaka
 date: 2025-05-07
 categories:
 - "生活"

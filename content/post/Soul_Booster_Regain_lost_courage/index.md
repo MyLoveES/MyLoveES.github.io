@@ -1,5 +1,5 @@
 ---
-title: Soul Booster - Regain Lost Courage
+title: 振魂石 - 再次鼓起丧失的勇气
 date: 2025-11-11
 categories:
   - 生活
